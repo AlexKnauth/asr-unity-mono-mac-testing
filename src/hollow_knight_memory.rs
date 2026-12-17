@@ -228,6 +228,51 @@ static HOLLOW_KNIGHT_POINTERS: &[(&str, (&str, usize, &[&str]), Type)] = &[
         ),
         Type::I32,
     ),
+    /*
+    ---
+    GameManager checkpointSprite isShowing: false
+    GameManager checkpointSprite state: 0
+    ---
+    GameManager checkpointSprite isShowing: true
+    GameManager checkpointSprite state: 1
+    ---
+    GameManager checkpoinSprite isShowing: false
+    ---
+    GameManager checkpointSprite state: 3
+    ---
+    GameManager checkpointSprite state: 0
+    ---
+    guessing state 0 = NotStarted, and so any non-zero value will hold up the next scene load
+    */
+    (
+        "GameManager checkpointSprite isShowing",
+        (
+            "GameManager",
+            0,
+            &[
+                "_instance",
+                "<ui>k__BackingField",
+                "checkpointSprite",
+                "isShowing",
+            ],
+        ),
+        Type::Bool,
+    ),
+    (
+        "GameManager checkpointSprite state",
+        (
+            "GameManager",
+            0,
+            &[
+                "_instance",
+                "<ui>k__BackingField",
+                "checkpointSprite",
+                "state",
+            ],
+        ),
+        Type::I32,
+    ),
+    // checkpointSprite state value__ is useless
     // ("GameManager camera target destination", ("GameManager", 0, &["_instance", "<cameraCtrl>k__BackingField", "camTarget", "destination"]), Type::Vector3),
     (
         "GameManager acceptingInput",
