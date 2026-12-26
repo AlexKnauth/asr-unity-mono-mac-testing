@@ -1,0 +1,64 @@
+[08:21:41][Auto Splitter][INFO] GameManager GameState: 4
+[08:21:41][Auto Splitter][INFO] GameManager uiState vanilla: 4
+[08:21:41][Auto Splitter][INFO] GameManager acceptingInput: false
+[08:21:41][Auto Splitter][INFO]   ---
+[08:21:41][Auto Splitter][INFO] GameManager acceptingInput: true
+[08:21:41][Auto Splitter][INFO]   ---
+[08:21:49][Auto Splitter][INFO] PlayerData disablePause: true
+[08:21:49][Auto Splitter][INFO]   ---
+[08:21:50][Auto Splitter][INFO] PlayerData pinstressInsideSitting: false
+[08:21:50][Auto Splitter][INFO]   ---
+[08:21:50][Auto Splitter][INFO] GameManager sceneName: "Cinematic_Stag_travel"
+[08:21:50][Auto Splitter][INFO] GameManager nextSceneName: "Bellway_Aqueduct"
+[08:21:50][Auto Splitter][INFO] GameManager GameState: 7
+[08:21:50][Auto Splitter][INFO] GameManager uiState vanilla: 3
+[08:21:50][Auto Splitter][INFO] GameManager acceptingInput: false
+[08:21:50][Auto Splitter][INFO] hero_ctrl transitionState: 1
+[08:21:50][Auto Splitter][INFO] GameManager IsInSceneTransition: true
+[08:21:50][Auto Splitter][INFO] GameManager isLoading: true
+[08:21:50][Auto Splitter][INFO] GameManager sceneLoad: 932209936
+[08:21:50][Auto Splitter][INFO] SceneLoad IsFetchAllowed: true
+[08:21:50][Auto Splitter][INFO] SceneLoad IsActivationAllowed: false
+[08:21:50][Auto Splitter][INFO] SceneLoad IsUnloadAssetsRequired: false
+[08:21:50][Auto Splitter][INFO] SceneLoad IsGarbageCollectRequired: false
+[08:21:50][Auto Splitter][INFO] SceneLoad IsFinished: false
+[08:21:50][Auto Splitter][INFO] SceneLoad WaitForFade: false
+[08:21:50][Auto Splitter][INFO]   ---
+[08:21:50][Auto Splitter][INFO] GameManager acceptingInput: true
+[08:21:50][Auto Splitter][INFO]   ---
+[08:21:52][Auto Splitter][INFO] SceneLoad IsActivationAllowed: true
+[08:21:52][Auto Splitter][INFO]   ---
+[08:21:52][Auto Splitter][INFO] GameManager GameState: 6
+[08:21:52][Auto Splitter][INFO]   ---
+[08:21:52][Auto Splitter][INFO] GameManager sceneName: "Bellway_Aqueduct"
+[08:21:52][Auto Splitter][INFO] SceneLoad IsUnloadAssetsRequired: true
+[08:21:52][Auto Splitter][INFO] SceneLoad IsGarbageCollectRequired: true
+[08:21:52][Auto Splitter][INFO]   ---
+[08:21:52][Auto Splitter][INFO] GameManager isLoading: false
+[08:21:52][Auto Splitter][INFO] SceneLoad IsFinished: true
+[08:21:52][Auto Splitter][INFO]   ---
+[08:21:52][Auto Splitter][INFO] GameManager GameState: 3
+[08:21:52][Auto Splitter][INFO] hero_ctrl transitionState: 2
+[08:21:52][Auto Splitter][INFO] PlayerData disablePause: false
+[08:21:52][Auto Splitter][INFO]   ---
+[08:21:52][Auto Splitter][INFO] GameManager uiState vanilla: 4
+[08:21:52][Auto Splitter][INFO] GameManager IsInSceneTransition: false
+[08:21:52][Auto Splitter][INFO] GameManager sceneLoad: 0
+[08:21:52][Auto Splitter][INFO] SceneLoad IsFetchAllowed: null
+[08:21:52][Auto Splitter][INFO] SceneLoad IsActivationAllowed: null
+[08:21:52][Auto Splitter][INFO] SceneLoad IsUnloadAssetsRequired: null
+[08:21:52][Auto Splitter][INFO] SceneLoad IsGarbageCollectRequired: null
+[08:21:52][Auto Splitter][INFO] SceneLoad IsFinished: null
+[08:21:52][Auto Splitter][INFO] SceneLoad WaitForFade: null
+[08:21:52][Auto Splitter][INFO] PlayerData disablePause: true
+[08:21:52][Auto Splitter][INFO]   ---
+[08:21:52][Auto Splitter][INFO] GameManager GameState: 4
+[08:21:52][Auto Splitter][INFO] hero_ctrl transitionState: 0
+[08:21:52][Auto Splitter][INFO] PlayerData disablePause: false
+[08:21:52][Auto Splitter][INFO]   ---
+[08:22:03][Auto Splitter][INFO] GameManager GameState: 5
+[08:22:03][Auto Splitter][INFO] GameManager uiState vanilla: 5
+[08:22:03][Auto Splitter][INFO] GameManager acceptingInput: false
+[08:22:03][Auto Splitter][INFO]   ---
+[08:22:03][Auto Splitter][INFO] GameManager acceptingInput: true
+[08:22:03][Auto Splitter][INFO]   ---
